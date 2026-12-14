@@ -182,7 +182,7 @@ python metering/rtt/teste_rtt.py --ip <IP_DO_DISPOSITIVO> --n 30 --csv resultado
 - **270/270** pedidos com sucesso
 - Um pico de ≈2,1 s no M1 e outro no Raspberry, provavelmente a 1.ª retransmissão (`ACK_TIMEOUT` = 2 s)
 
-### 📉 Polling vs. Observe
+### Polling vs. Observe
 
 Média de mensagens CoAP por captura:
 
